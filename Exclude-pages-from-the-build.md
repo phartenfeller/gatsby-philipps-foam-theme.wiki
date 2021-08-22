@@ -18,4 +18,4 @@ plugins: [
 
 All markdown files in the `private` folder will be ignored an no HTML page generated for them.
 
-All links to excluded page wil be replaced with following text: `excluded page`. (issue #6)
+All links to excluded page wil be replaced with following text: `excluded page`. (issue [#6](https://github.com/phartenfeller/gatsby-philipps-foam-theme/issues/6))
