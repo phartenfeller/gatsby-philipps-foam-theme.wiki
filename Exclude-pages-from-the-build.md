@@ -1,4 +1,4 @@
-If you have private pages you don't want to include in you builds you can specify an ignore array in `your gatsby-config.js`:
+If you have private pages you don't want to include in you builds you can specify an `ignore` array in your `gatsby-config.js`:
 
 ```js
 plugins: [
